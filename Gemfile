@@ -41,5 +41,5 @@ gem "rack-reverse-proxy",
 group :metrics do
   gem "yabeda-puma-plugin"
   gem "yabeda-prometheus", "> 0.9.0"
-  gem "prometheus-client", "~> 4.2.5", require: File.expand_path(File.join(["lib", "metrics"]), __dir__)
+  gem "prometheus-client", "~> 5.0.0", require: File.expand_path(File.join(["lib", "metrics"]), __dir__)
 end
